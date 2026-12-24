@@ -1,0 +1,106 @@
+{
+  "info": {
+    "name": "Lesson 01 - My server",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "C3 - Home",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - About",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/about",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - Time",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/time",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - Books",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/books",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - Echo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:3000/api/echo",
+        "description": "Ожидаемый статус: 200",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Привет\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - Invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:3000/api/echo",
+        "description": "Ожидаемый статус: 400",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"message\":}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "C3 - Unknown route",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/missing",
+        "description": "Ожидаемый статус: 404"
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "info": {
+    "name": "Lesson 01",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "B1 - Get all posts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/posts",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "B2 - Get post 10",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/posts/10",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "B3 - Post not found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/posts/500",
+        "description": "Ожидаемый статус: 404"
+      },
+      "response": []
+    },
+    {
+      "name": "B4a - Comments by path",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/posts/5/comments",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "B4b - Comments by query",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/comments?postId=5",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    },
+    {
+      "name": "B5 - Create post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "https://jsonplaceholder.typicode.com/posts",
+        "description": "Ожидаемый статус: 201",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Первый пост\",\n  \"body\": \"Практическая работа Егора\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "B6 - Update post",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "https://jsonplaceholder.typicode.com/posts/1",
+        "description": "Ожидаемый статус: 200",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 1,\n  \"title\": \"Новый заголовок\",\n  \"body\": \"Изменённый текст\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "B7 - Delete post",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "https://jsonplaceholder.typicode.com/posts/1",
+        "description": "Ожидаемый статус: 200"
+      },
+      "response": []
+    }
+  ]
+}
